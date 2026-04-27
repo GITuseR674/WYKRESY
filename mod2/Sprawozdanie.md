@@ -10,3 +10,10 @@
 1. Napisanie skryptu rysującego wykresy i przetwarzającego dane
 1. Zamieszczenie projektu na Githubie
 ### WYKRESY RYSOWANE PRZEZ SKRYPT
+- zużycie energii a poszczególne dni tygodnia
+- zużycie energii w ciągu kolejnych dni okresu zawartego w pliku
+- średnie zużycie energii a godzina w ciągu doby
+- średnie zużycie energii w poszczególnych miesiącach
+- średnia temperatura w pomieszczeniach
+- temperatura zewnętrzna a zużycie energii
+- prędkość wiatru a zużycie energii
